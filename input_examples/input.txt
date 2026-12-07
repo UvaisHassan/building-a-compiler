@@ -1,10 +1,12 @@
-var a = "global";
-{
-  fun showA() {
-    print a;
-  }
+// ChatGPT generated example code to test 'init'.
 
-  showA();
-  var a = "block";
-  showA();
+// 5. Calling init explicitly
+class Example {
+  init(value) {
+    this.value = value;
+  }
 }
+
+var example = Example(10);
+example.init(20);
+print example.value; // 20
