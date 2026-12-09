@@ -1,1 +1,4 @@
 jlox/out/
+
+# C build artifacts
+clox/build/
